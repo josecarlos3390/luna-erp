@@ -1,5 +1,5 @@
-app_name = "luna_custom"
-app_title = "Luna Custom"
+app_name = "luna_erp"
+app_title = "Luna ERP"
 app_publisher = "Luna ERP"
 app_description = "Customizations and extensions for Luna ERP"
 app_email = "admin@luna.localhost"
@@ -13,11 +13,11 @@ app_license = "mit"
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [
 # 	{
-# 		"name": "luna_custom",
-# 		"logo": "/assets/luna_custom/logo.png",
-# 		"title": "Luna Custom",
-# 		"route": "/luna_custom",
-# 		"has_permission": "luna_custom.api.permission.has_app_permission"
+# 		"name": "luna_erp",
+# 		"logo": "/assets/luna_erp/logo.png",
+# 		"title": "Luna ERP",
+# 		"route": "/luna_erp",
+# 		"has_permission": "luna_erp.api.permission.has_app_permission"
 # 	}
 # ]
 
@@ -25,15 +25,15 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/luna_custom/css/luna_custom.css"
-# app_include_js = "/assets/luna_custom/js/luna_custom.js"
+# app_include_css = "/assets/luna_erp/css/luna_erp.css"
+# app_include_js = "/assets/luna_erp/js/luna_erp.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/luna_custom/css/luna_custom.css"
-# web_include_js = "/assets/luna_custom/js/luna_custom.js"
+# web_include_css = "/assets/luna_erp/css/luna_erp.css"
+# web_include_js = "/assets/luna_erp/js/luna_erp.js"
 
 # include custom scss in every website theme (without file extension ".scss")
-# website_theme_scss = "luna_custom/public/scss/website"
+# website_theme_scss = "luna_erp/public/scss/website"
 
 # include js, css files in header of web form
 # webform_include_js = {"doctype": "public/js/doctype.js"}
@@ -51,7 +51,7 @@ app_license = "mit"
 # Svg Icons
 # ------------------
 # include app icons in desk
-# app_include_icons = "luna_custom/public/icons.svg"
+# app_include_icons = "luna_erp/public/icons.svg"
 
 # Home Pages
 # ----------
@@ -78,49 +78,49 @@ app_license = "mit"
 
 # add methods and filters to jinja environment
 # jinja = {
-# 	"methods": "luna_custom.utils.jinja_methods",
-# 	"filters": "luna_custom.utils.jinja_filters"
+# 	"methods": "luna_erp.utils.jinja_methods",
+# 	"filters": "luna_erp.utils.jinja_filters"
 # }
 
 # Installation
 # ------------
 
-# before_install = "luna_custom.install.before_install"
-# after_install = "luna_custom.install.after_install"
+# before_install = "luna_erp.install.before_install"
+# after_install = "luna_erp.install.after_install"
 
 # Uninstallation
 # ------------
 
-# before_uninstall = "luna_custom.uninstall.before_uninstall"
-# after_uninstall = "luna_custom.uninstall.after_uninstall"
+# before_uninstall = "luna_erp.uninstall.before_uninstall"
+# after_uninstall = "luna_erp.uninstall.after_uninstall"
 
 # Integration Setup
 # ------------------
 # To set up dependencies/integrations with other apps
 # Name of the app being installed is passed as an argument
 
-# before_app_install = "luna_custom.utils.before_app_install"
-# after_app_install = "luna_custom.utils.after_app_install"
+# before_app_install = "luna_erp.utils.before_app_install"
+# after_app_install = "luna_erp.utils.after_app_install"
 
 # Integration Cleanup
 # -------------------
 # To clean up dependencies/integrations with other apps
 # Name of the app being uninstalled is passed as an argument
 
-# before_app_uninstall = "luna_custom.utils.before_app_uninstall"
-# after_app_uninstall = "luna_custom.utils.after_app_uninstall"
+# before_app_uninstall = "luna_erp.utils.before_app_uninstall"
+# after_app_uninstall = "luna_erp.utils.after_app_uninstall"
 
 # Build
 # ------------------
 # To hook into the build process
 
-# after_build = "luna_custom.build.after_build"
+# after_build = "luna_erp.build.after_build"
 
 # Desk Notifications
 # ------------------
 # See frappe.core.notifications.get_notification_config
 
-# notification_config = "luna_custom.notifications.get_notification_config"
+# notification_config = "luna_erp.notifications.get_notification_config"
 
 # Permissions
 # -----------
@@ -151,47 +151,47 @@ app_license = "mit"
 
 # scheduler_events = {
 # 	"all": [
-# 		"luna_custom.tasks.all"
+# 		"luna_erp.tasks.all"
 # 	],
 # 	"daily": [
-# 		"luna_custom.tasks.daily"
+# 		"luna_erp.tasks.daily"
 # 	],
 # 	"hourly": [
-# 		"luna_custom.tasks.hourly"
+# 		"luna_erp.tasks.hourly"
 # 	],
 # 	"weekly": [
-# 		"luna_custom.tasks.weekly"
+# 		"luna_erp.tasks.weekly"
 # 	],
 # 	"monthly": [
-# 		"luna_custom.tasks.monthly"
+# 		"luna_erp.tasks.monthly"
 # 	],
 # }
 
 # Testing
 # -------
 
-# before_tests = "luna_custom.install.before_tests"
+# before_tests = "luna_erp.install.before_tests"
 
 # Extend DocType Class
 # ------------------------------
 #
 # Specify custom mixins to extend the standard doctype controller.
 # extend_doctype_class = {
-# 	"Task": "luna_custom.custom.task.CustomTaskMixin"
+# 	"Task": "luna_erp.custom.task.CustomTaskMixin"
 # }
 
 # Overriding Methods
 # ------------------------------
 #
 # override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "luna_custom.event.get_events"
+# 	"frappe.desk.doctype.event.event.get_events": "luna_erp.event.get_events"
 # }
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
 # override_doctype_dashboards = {
-# 	"Task": "luna_custom.task.get_dashboard_data"
+# 	"Task": "luna_erp.task.get_dashboard_data"
 # }
 
 # exempt linked doctypes from being automatically cancelled
@@ -205,13 +205,13 @@ app_license = "mit"
 
 # Request Events
 # ----------------
-# before_request = ["luna_custom.utils.before_request"]
-# after_request = ["luna_custom.utils.after_request"]
+# before_request = ["luna_erp.utils.before_request"]
+# after_request = ["luna_erp.utils.after_request"]
 
 # Job Events
 # ----------
-# before_job = ["luna_custom.utils.before_job"]
-# after_job = ["luna_custom.utils.after_job"]
+# before_job = ["luna_erp.utils.before_job"]
+# after_job = ["luna_erp.utils.after_job"]
 
 # User Data Protection
 # --------------------
@@ -241,7 +241,7 @@ app_license = "mit"
 # --------------------------------
 
 # auth_hooks = [
-# 	"luna_custom.auth.validate"
+# 	"luna_erp.auth.validate"
 # ]
 
 # Automatically update python controller files with type annotations for this app.

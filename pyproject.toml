@@ -1,5 +1,5 @@
 [project]
-name = "luna_custom"
+name = "luna_erp"
 authors = [
     { name = "Luna ERP", email = "admin@luna.localhost"}
 ]

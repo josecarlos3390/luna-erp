@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: luna_custom\n"
+"Project-Id-Version: luna_erp\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es\n"
