@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "creation": "2026-07-09 20:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "branding_section",
+  "app_tagline",
+  "primary_color",
+  "support_email",
+  "localization_cb",
+  "default_currency"
+ ],
+ "fields": [
+  {
+   "fieldname": "branding_section",
+   "fieldtype": "Section Break",
+   "label": "Branding"
+  },
+  {
+   "fieldname": "app_tagline",
+   "fieldtype": "Data",
+   "label": "App Tagline"
+  },
+  {
+   "fieldname": "primary_color",
+   "fieldtype": "Color",
+   "label": "Primary Color",
+   "default": "#4463F1"
+  },
+  {
+   "fieldname": "support_email",
+   "fieldtype": "Data",
+   "label": "Support Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "localization_cb",
+   "fieldtype": "Column Break",
+   "label": "Localization"
+  },
+  {
+   "fieldname": "default_currency",
+   "fieldtype": "Link",
+   "label": "Default Currency",
+   "options": "Currency"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-07-09 20:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Luna Custom",
+ "name": "Luna Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

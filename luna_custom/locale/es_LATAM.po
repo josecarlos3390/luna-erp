@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luna_custom\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_LATAM\n"
+
+msgid "Luna Settings"
+msgstr "Configuración de Luna"
+
+msgid "Branding"
+msgstr "Marca"
+
+msgid "App Tagline"
+msgstr "Lema de la app"
+
+msgid "Primary Color"
+msgstr "Color principal"
+
+msgid "Support Email"
+msgstr "Correo de soporte"
+
+msgid "Localization"
+msgstr "Localización"
+
+msgid "Default Currency"
+msgstr "Moneda predeterminada"

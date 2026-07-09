@@ -1,0 +1,17 @@
+[
+ {
+  "based_on": "es",
+  "date_format": "",
+  "docstatus": 0,
+  "doctype": "Language",
+  "enabled": 1,
+  "first_day_of_the_week": "",
+  "flag": null,
+  "language_code": "es-LATAM",
+  "language_name": "Español (Latinoamérica)",
+  "modified": "2026-07-09 16:28:41.035251",
+  "name": "es-LATAM",
+  "number_format": "",
+  "time_format": ""
+ }
+]
